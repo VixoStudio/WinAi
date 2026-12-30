@@ -23,7 +23,7 @@ WinAi — приложение на Android: локальный приватны
 
 | | | |
 |---|---|---|
-| ![Первый запуск](preview/showcase/01-first-run.png)<br>Первый запуск: подбор модели по памяти | ![Чат](preview/showcase/02-chat-empty.png)<br>Чат: подсказки, микрофон и стили | ![Формулы и схемы](preview/showcase/03-demo-math.png)<br>Формулы, теорема Пифагора, треугольник и окружности |
+| ![Первый запуск](preview/showcase/01-first-run.png)<br>Первый запуск: подбор модели по памяти | ![Чат](preview/showcase/02-chat-empty.png)<br>Чат: подсказки, микрофон и композер | ![Формулы и схемы](preview/showcase/03-demo-math.png)<br>Формулы, теорема Пифагора, треугольник и окружности |
 | ![Модели](preview/showcase/04-models.png)<br>«Модели»: вкладки и понятные уровни | ![Онлайн](preview/showcase/05-models-online.png)<br>Онлайн-модель WinLLM Orbit (z.ai) | ![Настройки](preview/showcase/06-settings.png)<br>Настройки: авто-токены и онлайн-модель |
 | ![Обновления](preview/showcase/07-settings-updates.png)<br>«Обновления»: приложение и модели ИИ | ![Кроссворд](preview/showcase/08-demo-crossword.png)<br>Кроссворд: сетка, подсказки и ответы | ![Иконка](preview/icon-512.png)<br>Иконка WinAi (вектор) |
 
