@@ -24,9 +24,9 @@ WinAi — приложение на Android: локальный приватны
 | ![Первый запуск](preview/showcase/01-first-run.png)<br>Первый запуск: подбор модели по памяти | ![Чат](preview/showcase/02-chat-empty.png)<br>Чат, таб-бар режимов и сценарии | ![Формулы и схемы](preview/showcase/03-demo-math.png)<br>Формулы, теорема Пифагора, схемы |
 | ![Модели](preview/showcase/04-models.png)<br>«Модели»: 4 плитки категорий и выбор | ![Онлайн](preview/showcase/05-models-online.png)<br>Онлайн WinLLM Orbit без ключей | ![Настройки](preview/showcase/06-settings.png)<br>Настройки: онлайн без ключей |
 | ![Обновления](preview/showcase/07-settings-updates.png)<br>«Обновления»: приложение и модели ИИ | ![Кроссворд](preview/showcase/08-demo-crossword.png)<br>Кроссворд: сетка, подсказки и ответы | ![Картинки](preview/showcase/09-images.png)<br>«Картинки»: студия WinFoto и стили |
-| ![Play: настройка](preview/showcase/10-play-setup.png)<br>Play: настройка двух PIN | ![Play: комната](preview/showcase/11-play-room.png)<br>Play: личное пространство | ![Разговор](preview/showcase/12-voice.png)<br>«Разговор»: голосовой режим |
+| ![Play: настройка](preview/showcase/10-play-setup.png)<br>Play: настройка двух PIN | ![Разговор](preview/showcase/11-voice.png)<br>«Разговор»: голосовой режим | ![Иконка](preview/icon-512.png)<br>Иконка WinAi: контурная W на #D97757 |
 
-Иконка приложения: [preview/icon-512.png](preview/icon-512.png).
+Всего 11 скриншотов 1080×2400; открытая комната Play намеренно не снимается — при разблокированном Play окно защищено `FLAG_SECURE`.
 
 ## Возможности приложения
 
@@ -220,12 +220,12 @@ preview\preview-apk.bat dist\WinAi-2.1.0-universal-release-signed.apk          #
 | `validate_catalog.py --check-hf` | OK: 5 моделей, размеры, SHA-256 и URL подтверждены HF; `models.json` = `assets/models.json` |
 | HF API | 5 публичных репозиториев VixoStudio (Spark 2.1, Pulse 2.1, Glint 1.0, Lumen 1.1, WinFoto Mini 1.0): файлы и размеры совпадают, LFS SHA-256 совпадают; 19 старых репозиториев удалены; токены отозваны, `.hf_token` удалён |
 | Живой зонд keyless-онлайн | Pollinations classic, FLM, ApiAiFree — HTTP 200, SSE-стриминг; FreeSerp и DuckDuckGo Lite вернули результаты (30.12.2026) |
-| GitHub Releases | Репозиторий [VixoStudio/WinAi](https://github.com/VixoStudio/WinAi) (public, ветка main): релиз [v2.1.0](https://github.com/VixoStudio/WinAi/releases/tag/v2.1.0) — `WinAi-2.1.0-universal-release-signed.apk` (31 585 382 Б, digest `sha256:73ea981f…`) и `models.json` (9286 Б, digest `sha256:8bed3549…`); в `main` — README, `models.json` и 12 скриншотов `preview/showcase/` + `preview/icon-512.png`; релиз `v2.0.0` и более ранние сохранены |
+| GitHub Releases | Репозиторий [VixoStudio/WinAi](https://github.com/VixoStudio/WinAi) (public, ветка main): релиз [v2.1.0](https://github.com/VixoStudio/WinAi/releases/tag/v2.1.0) — `WinAi-2.1.0-universal-release-signed.apk` (31 585 382 Б, digest `sha256:73ea981f…`) и `models.json` (9286 Б, digest `sha256:8bed3549…`); в `main` — README, `models.json` и 11 скриншотов `preview/showcase/` + `preview/icon-512.png`; релиз `v2.0.0` и более ранние сохранены |
 | training / dataset `unittest` | 33 OK / 13 OK |
 | `check_positioning.py` / скан запрещённых слов | 0 нарушений / 0 (кроме списка-стража `UiTextGuardTest`) |
 | Реальное обучение WinLLM 2.1 | Spark 2.1 (180 шагов, eval_loss 0,7211, 11/11), Pulse 2.1 (140 шагов, eval_loss 0,6853); QLoRA 4-bit, HF-загрузка подтверждена |
 | WinFoto Mini на хосте | CPU 512×512 — 116,2 с, 1928 МБ; 384×384 — 66,2 с; GPU Vulkan — 89,5 с; стили проверены unit-тестом |
-| Эмулятор Android 15 x86_64 (WinAi 2.1.0) | Установка подписанного APK, первый запуск с подбором, чат с Spark 2.1, режимы Чат/Картинки/Разговор/Play, студия «Картинки», голосовой экран, Play (настройка PIN + вход в комнату), «Модели» (4 плитки: Чат/Онлайн/Фото/Рисунок), «Настройки» (онлайн без ключей, обновления), демо-экраны формул/схем и кроссворда; сняты 12 PNG 1080×2400; эмулятор остановлен |
+| Эмулятор Android 15 x86_64 (WinAi 2.1.0) | Установка подписанного APK, первый запуск с подбором, чат с Spark 2.1, режимы Чат/Картинки/Разговор/Play, студия «Картинки», голосовой экран, Play (настройка PIN + вход в комнату), «Модели» (4 плитки: Чат/Онлайн/Фото/Рисунок), «Настройки» (онлайн без ключей, обновления), демо-экраны формул/схем и кроссворда; сняты 11 PNG 1080×2400; эмулятор остановлен |
 
 | Не проверено | Причина |
 |---|---|
